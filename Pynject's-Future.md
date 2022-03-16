@@ -1,4 +1,4 @@
-# Pynject's Future
+## Shift in Direction
 Hello everyone, if you're reading this I'm going to assume you're interested in the future of Pynject. I am writing up this document because my idea of what a completed Pynject looks like has drastically shifted and my work on this project will reflect my change of perspective. 
 
 My reason for starting this project was to assist me in reversing a closed-source Python application. In turn, my scope was quite large. I wrote a simple executor to store, inject, and debug my scripts. I wrote an inspector so I could visualize how the program was laid out. With these two tools I finished the reversing process. I didn't want to stop working on Pynject though, and began working on a payload for debugging.
